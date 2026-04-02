@@ -1,0 +1,41 @@
+{
+	"name": "NongNghiep40",
+	"version": "1.0.0",
+	"author": "Nguyen Huu Dat",
+	"descriptionmsg": "nongnghieptube-desc",
+	"type": "specialpage",
+	"requires": {
+		"MediaWiki": ">= 1.35.0"
+	},
+	"MessagesDirs": {
+		"NongNghiep40": [
+			"i18n"
+		]
+	},
+	"AutoloadClasses": {
+		"SpecialNongNghiep40": "includes/SpecialNongNghiep40.php"
+	},
+	"SpecialPages": {
+		"NongNghiep40": "SpecialNongNghiep40"
+	},
+	"ResourceModules": {
+		"ext.nongnghiep40": {
+			"scripts": "modules/ext.nongnghiep40.js",
+			"styles": "modules/ext.nongnghiep40.css",
+			"dependencies": [
+				"jquery"
+			],
+			"localBasePath": "",
+			"remoteExtPath": "NongNghiep40",
+			"targets": [
+				"desktop",
+				"mobile"
+			]
+		}
+	},
+	"ResourceFileModulePaths": {
+		"localBasePath": "",
+		"remoteExtPath": "NongNghiep40"
+	},
+	"manifest_version": 2
+}
